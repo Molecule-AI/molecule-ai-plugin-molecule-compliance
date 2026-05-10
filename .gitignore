@@ -19,3 +19,9 @@
 # Workspace auth tokens
 .auth-token
 .auth_token
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
